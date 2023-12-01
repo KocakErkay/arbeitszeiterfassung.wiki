@@ -1,1 +1,1 @@
-Welcome to the arbeitszeiterfassung wiki!
+Willkommen zur Arbeitszeiterfassung-Wiki
